@@ -71,30 +71,31 @@ Die Ausgabe sieht dann wie folgt aus:
 Evt. aus 1Password die keys in das Verzeichnis ~/.ssh kopieren
 keys zum agent hinzufügen
 `$ ssh-add -K ~/.ssh/id_rsa`
-Software einrichten
-1Password einrichten
-Google Drive einrichten
-Alfred starten und sync einrichten (~/Google Drive/Apps/Alfred)
-Fonts aus Google Drive installieren
-Magnet starten
-Dato starten und konfigurieren
-Synology Drive konfigurieren
-Firefox & Brave einrichten
-Google Account einrichten
-SSH einrichten
-CSS (Citrix installieren & VPN)
-Software manuell installieren: Bitdefender
-Hazel mit Sync Settings konfigurieren
-Creative Cloud einrichten
-  im /user/local/Caskroom/… manuell den installer öffnen
-  Lightroom installieren
-Jetbrains Toolbox starten
-  Webstorm
-  IntelliJ
-Apps konfigurieren
-  VS Code Sync
-  Webstorm Sync
-  Alfred Sync einrichten
 
+### Software einrichten
+* 1Password einrichten
+* Google Drive einrichten
+* Alfred starten und sync einrichten (~/Google Drive/Apps/Alfred)
+* Fonts aus Google Drive installieren
+* Magnet starten
+* Dato starten und konfigurieren
+* Synology Drive konfigurieren
+* Firefox & Brave einrichten
+* Google Account einrichten
+* SSH einrichten
+* CSS (Citrix installieren & VPN)
+* Software manuell installieren: Bitdefender
+* Hazel mit Sync Settings konfigurieren
+* Creative Cloud einrichten
+* * im /user/local/Caskroom/… manuell den installer öffnen
+* * Lightroom installieren
+* Jetbrains Toolbox starten
+* * Webstorm
+* * IntelliJ
+* Apps konfigurieren
+* * VS Code Sync
+* * Webstorm Sync
+* * Alfred Sync einrichten
 
+### Links
 https://www.jurnalanas.com/node-js-mac-m1/
