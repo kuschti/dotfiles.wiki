@@ -90,12 +90,12 @@ keys zum agent hinzufügen
 * * im /user/local/Caskroom/… manuell den installer öffnen
 * * Lightroom installieren
 * Jetbrains Toolbox starten
-* * Webstorm
-* * IntelliJ
+  * Webstorm
+  * IntelliJ
 * Apps konfigurieren
-* * VS Code Sync
-* * Webstorm Sync
-* * Alfred Sync einrichten
+  * VS Code Sync
+  * Webstorm Sync
+  * Alfred Sync einrichten
 
 ### Links
 https://www.jurnalanas.com/node-js-mac-m1/
