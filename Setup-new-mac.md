@@ -70,7 +70,7 @@ Die Ausgabe sieht dann wie folgt aus:
 ### existierenden ssh key verwenden:
 Evt. aus 1Password die keys in das Verzeichnis ~/.ssh kopieren
 keys zum agent hinzufügen
-`$ ssh-add -K ~/.ssh/id_rsa`
+`$ ssh-add --apple-use-keychain ~/.ssh/id_rsa`
 
 ### Software einrichten
 * 1Password einrichten
